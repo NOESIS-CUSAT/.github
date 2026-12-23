@@ -103,7 +103,7 @@ Our community is driven by action, not just ideas.
 
 ## 📜 Community Guidelines
 
-NOESIS is committed to providing a safe, inclusive, and welcoming environment for everyone. All members are expected to adhere to our [Code of Conduct]([LINK]). By participating, you agree to uphold this code.
+NOESIS is committed to providing a safe, inclusive, and welcoming environment for everyone. All members are expected to adhere to our [Code of Conduct](https://github.com/NOESIS-CUSAT/.github/blob/main/CODE_OF_CONDUCT.md). By participating, you agree to uphold this code.
 
 ---
 
